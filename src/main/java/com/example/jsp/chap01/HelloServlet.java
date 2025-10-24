@@ -27,12 +27,7 @@ public class HelloServlet extends HttpServlet {
         out.println("<div style='color:red;'>");
         out.println("<h1>Hello World!</h1>");
         out.println("</div>");
-
-
-
     }
-
-    
 }
 
 
