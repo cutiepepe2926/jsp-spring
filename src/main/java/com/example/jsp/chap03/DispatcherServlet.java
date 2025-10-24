@@ -27,6 +27,8 @@ public class DispatcherServlet extends HttpServlet {
         } else if (uri.equals("/chap03/bye.do")) {
             handlerController = new ByeController();
             
+        } else if (uri.equals("/chap03/simple.do")) {
+            handlerController = new SimpleController();
         } else {
             // 404 에러 처리
             response.setStatus(HttpServletResponse.SC_NOT_FOUND);
